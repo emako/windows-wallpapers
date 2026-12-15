@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Windows Wallpapers</title>
+  <meta name="description" content="Browse Windows wallpapers from XP through Windows 11 and download the original files from GitHub.">
+  <meta name="theme-color" content="#10110f">
+  <link rel="canonical" href="https://emako.github.io/windows-wallpapers/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,480;0,6..72,560;1,6..72,480&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand-block">
+        <p class="kicker">Archive</p>
+        <a class="brand" href="#all">Windows<br>Wallpapers</a>
+        <p class="brand-note">XP through Windows 11</p>
+      </div>
+      <label class="search">
+        <span class="sr-only">Search wallpapers</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.4 10.4 13.2 13.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="Search wallpapers" autocomplete="off" enterkeyhint="search">
+      </label>
+      <nav id="nav" class="nav" aria-label="Collections"></nav>
+      <p class="side-foot"><a href="https://github.com/emako/windows-wallpapers">View repository</a></p>
+    </aside>
+    <main id="main">
+      <p id="boot" class="boot">Loading the archive…</p>
+      <div id="hero"></div>
+      <div id="stage"></div>
+      <footer class="colophon">
+        Previews on this page are resized. Download saves the original file from
+        <a href="https://github.com/emako/windows-wallpapers">emako/windows-wallpapers</a>.
+      </footer>
+    </main>
+  </div>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="light-title">
+      <figure id="light-figure">
+        <button class="step prev" type="button" data-step="-1" aria-label="Previous wallpaper">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.2 5.2 8 10 12.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <img id="light-img" alt="">
+        <button class="step next" type="button" data-step="1" aria-label="Next wallpaper">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.2 10.8 8 6 12.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </figure>
+      <aside class="sheet">
+        <button id="light-close" class="text-btn" type="button">Close</button>
+        <p id="light-kicker" class="kicker"></p>
+        <p id="light-title" class="light-title"></p>
+        <dl id="light-meta" class="meta-list"></dl>
+        <a id="light-download" class="btn btn-large" data-download href="#"></a>
+        <a id="light-open" class="quiet-link" href="#" target="_blank" rel="noopener">Open original in a new tab</a>
+        <p class="fine">The picture in the viewer is a resized preview. Download saves the original file from GitHub.</p>
+      </aside>
+    </div>
+  </div>
+  <noscript><p class="boot">This gallery needs JavaScript to list the wallpapers and download the originals.</p></noscript>
+  <script src="app.js?v=2" defer></script>
+</body>
+</html>
