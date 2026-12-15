@@ -1,0 +1,38 @@
+Wallpaper images are not covered by the MIT License below.
+
+The image files in this repository, including the collection folders and the
+resized previews in docs/previews/, are copyrighted by their respective
+owners. That is principally Microsoft Corporation. The GitHub desktop images
+are copyrighted by GitHub, Inc.
+
+This repository does not own those images and does not grant any right to
+copy, modify, publish, or redistribute them. docs/manifest.json is a catalog
+of those files and is not part of the licensed software.
+
+Gallery code
+------------
+
+The original gallery source is licensed under the MIT License:
+
+- scripts/, except scripts/.gallery-cache.json
+- docs/index.html, docs/app.js, docs/styles.css, and docs/favicon.svg
+
+Copyright (c) 2026 emako
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
